@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap"
       rel="stylesheet"
     />
     <link
@@ -21,7 +21,10 @@
   <body>
     <header class="header">
       <nav class="navbar container">
-        <a href="#" class="logo"> <i class="fas fa-home"></i>HDE </a>
+        <a href="#" class="logo">
+          <span class="logo-icon"><i class="fas fa-home"></i></span>
+          HDE
+        </a>
         <ul class="nav-menu" id="nav-menu">
           <li><a href="#how-it-works" class="nav-link">Features</a></li>
           <li><a href="#pricing" class="nav-link">Go Pro</a></li>
@@ -30,7 +33,7 @@
             <a
               href="https://homedesignenglish.com/"
               target="_blank"
-              class="nav-link"
+              class="nav-link btn-link"
               >Sign In</a
             >
           </li>
@@ -43,47 +46,57 @@
 
     <main>
       <section id="hero">
-        <div class="container">
-          <h1>Build Your Dream Home Without Financial Surprises.</h1>
-          <p>
-            Instantly estimate costs for construction, interiors, and services
-            with our suite of free, easy-to-use calculators, tailored for India.
-          </p>
-          <div class="hero-cta">
-            <a href="https://homedesignenglish.com/" target="_blank" class="btn"
-              >Get Your Free Estimate Now</a
-            >
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="tagline">Plan. Estimate. Build.</span>
+            <h1>Construction Cost Estimation Made Simple.</h1>
+            <p>
+              Stop guessing. Instantly estimate costs for construction,
+              interiors, and services with our suite of calculators tailored for
+              the Indian market.
+            </p>
+            <div class="hero-cta">
+              <a
+                href="https://homedesignenglish.com/"
+                target="_blank"
+                class="btn btn-primary"
+                >Start Calculating <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <i class="fas fa-drafting-compass big-icon"></i>
           </div>
         </div>
       </section>
 
       <section id="how-it-works">
         <div class="container">
-          <h2>Plan Your Project in 3 Simple Steps</h2>
+          <h2>Your Blueprint in 3 Steps</h2>
           <div class="steps">
             <div class="step">
+              <div class="step-number">1</div>
               <span class="icon"><i class="fas fa-ruler-combined"></i></span>
-              <h3>1. Enter Project Details</h3>
-              <p>
-                Provide your plot area, desired finish quality, and other key
-                project specifications.
-              </p>
+              <h3>Enter Details</h3>
+              <p>Input plot area and finish quality to set the baseline.</p>
+            </div>
+            <div class="step arrow-container">
+              <i class="fas fa-chevron-right step-arrow"></i>
             </div>
             <div class="step">
-              <span class="icon"><i class="fas fa-chart-pie"></i></span>
-              <h3>2. Get Instant Breakdowns</h3>
-              <p>
-                Receive a detailed cost breakdown in seconds, from foundation to
-                finishing.
-              </p>
+              <div class="step-number">2</div>
+              <span class="icon"><i class="fas fa-calculator"></i></span>
+              <h3>Get Breakdown</h3>
+              <p>Receive detailed costs for materials and labor instantly.</p>
+            </div>
+            <div class="step arrow-container">
+              <i class="fas fa-chevron-right step-arrow"></i>
             </div>
             <div class="step">
-              <span class="icon"><i class="fas fa-file-pdf"></i></span>
-              <h3>3. Plan with Confidence</h3>
-              <p>
-                Download, save, and share your reports to guide talks with
-                contractors and banks.
-              </p>
+              <div class="step-number">3</div>
+              <span class="icon"><i class="fas fa-file-contract"></i></span>
+              <h3>Plan Smarter</h3>
+              <p>Download PDF reports to negotiate better with contractors.</p>
             </div>
           </div>
         </div>
@@ -91,56 +104,67 @@
 
       <section id="features">
         <div class="container">
-          <h2>A Calculator for Every Stage of Your Build</h2>
+          <h2>Tools of the Trade</h2>
+          <p class="section-subtitle">Select a calculator to get started.</p>
+
           <div class="calculators-grid">
-            <div class="calc-card">
-              <span class="icon"><i class="fas fa-hard-hat"></i></span>
+            <div class="calc-card color-yellow">
+              <div class="card-header">
+                <span class="icon"><i class="fas fa-truck-pickup"></i></span>
+                <span class="badge free">FREE</span>
+              </div>
               <h3>Construction</h3>
-              <p>Estimate the core building cost based on area and quality.</p>
-              <span class="badge free">FREE</span>
-            </div>
-            <div class="calc-card">
-              <span class="icon"><i class="fas fa-hand-holding-usd"></i></span>
-              <h3>Loan EMI</h3>
-              <p>Calculate your monthly loan payments and total interest.</p>
-              <span class="badge free">FREE</span>
-            </div>
-            <div class="calc-card">
-              <span class="icon"><i class="fas fa-check-circle"></i></span>
-              <h3>Eligibility</h3>
-              <p>Check your potential home loan eligibility based on income.</p>
-              <span class="badge free">FREE</span>
+              <p>Core building cost estimates based on area.</p>
             </div>
 
-            <div class="calc-card pro-card">
+            <div class="calc-card color-blue">
+              <div class="card-header">
+                <span class="icon"><i class="fas fa-clipboard-check"></i></span>
+                <span class="badge free">FREE</span>
+              </div>
+              <h3>Eligibility</h3>
+              <p>Check potential home loan eligibility.</p>
+            </div>
+
+            <div class="calc-card color-orange">
+              <div class="card-header">
+                <span class="icon"><i class="fas fa-calendar-alt"></i></span>
+                <span class="badge free">FREE</span>
+              </div>
+              <h3>Loan EMI</h3>
+              <p>Monthly payments and interest calculator.</p>
+            </div>
+
+            <div class="calc-card color-teal pro-card">
               <a href="https://homedesignenglish.com/" target="_blank">
-                <span class="icon"><i class="fas fa-couch"></i></span>
+                <div class="card-header">
+                  <span class="icon"><i class="fas fa-couch"></i></span>
+                  <span class="badge pro">PRO</span>
+                </div>
                 <h3>Interiors <i class="fas fa-lock"></i></h3>
-                <p>
-                  Budget for furniture, modular kitchens, wardrobes, and more.
-                </p>
-                <span class="badge pro">PRO</span>
+                <p>Budget for kitchen, wardrobes, and furniture.</p>
               </a>
             </div>
-            <div class="calc-card pro-card">
+
+            <div class="calc-card color-brick pro-card">
               <a href="https://homedesignenglish.com/" target="_blank">
-                <span class="icon"><i class="fas fa-layer-group"></i></span>
+                <div class="card-header">
+                  <span class="icon"><i class="fas fa-layer-group"></i></span>
+                  <span class="badge pro">PRO</span>
+                </div>
                 <h3>Flooring <i class="fas fa-lock"></i></h3>
-                <p>
-                  Estimate costs for tiles, marble, granite, or wooden flooring.
-                </p>
-                <span class="badge pro">PRO</span>
+                <p>Estimates for tiles, granite, and marble.</p>
               </a>
             </div>
-            <div class="calc-card pro-card">
+
+            <div class="calc-card color-paint pro-card">
               <a href="https://homedesignenglish.com/" target="_blank">
-                <span class="icon"><i class="fas fa-paint-roller"></i></span>
+                <div class="card-header">
+                  <span class="icon"><i class="fas fa-paint-roller"></i></span>
+                  <span class="badge pro">PRO</span>
+                </div>
                 <h3>Painting <i class="fas fa-lock"></i></h3>
-                <p>
-                  Plan your painting budget for both interior and exterior
-                  walls.
-                </p>
-                <span class="badge pro">PRO</span>
+                <p>Interior and exterior wall painting costs.</p>
               </a>
             </div>
           </div>
@@ -149,44 +173,31 @@
 
       <section id="pricing">
         <div class="container">
-          <div class="pricing-content">
-            <div class="pricing-image">
-              <img
-                src="./image/01.png"
-                alt="Architect and client reviewing blueprints"
-              />
-            </div>
+          <div class="pricing-card-wrapper">
             <div class="pricing-details">
-              <h2>Go Pro and Plan Every Detail.</h2>
-              <p>
-                For a small one-time fee, unlock our complete suite of
-                specialized calculators and take full control of your project's
-                finances.
-              </p>
+              <h2>Unlock the Master Builder Suite</h2>
+              <p>Get accurate estimates for every single nut and bolt.</p>
               <ul class="features-list">
                 <li>
-                  <i class="fas fa-check-circle"></i> Access all 9+ specialized
-                  calculators.
+                  <i class="fas fa-check-square"></i> Access 9+ Calculators
                 </li>
                 <li>
-                  <i class="fas fa-check-circle"></i> Use Standard & Premium
-                  quality estimates.
+                  <i class="fas fa-check-square"></i> Premium Quality Estimates
                 </li>
                 <li>
-                  <i class="fas fa-check-circle"></i> Download and share
-                  unlimited PDF reports.
+                  <i class="fas fa-check-square"></i> Unlimited PDF Downloads
                 </li>
-                <li>
-                  <i class="fas fa-check-circle"></i> Get 2 years of full access
-                  with all updates.
-                </li>
+                <li><i class="fas fa-check-square"></i> 2 Years of Updates</li>
               </ul>
               <a
                 href="https://homedesignenglish.com/"
                 target="_blank"
-                class="btn"
-                >Upgrade to Pro Now</a
+                class="btn btn-primary"
+                >Upgrade to Pro</a
               >
+            </div>
+            <div class="pricing-visual">
+              <i class="fas fa-crown"></i>
             </div>
           </div>
         </div>
@@ -194,33 +205,42 @@
 
       <section id="testimonials">
         <div class="container">
-          <h2>Trusted by Homeowners Across India</h2>
+          <h2>What Builders Say</h2>
           <div class="testimonials-grid">
             <div class="testimonial-card">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
               <p>
-                "DreamHomeCalc was a lifesaver! It gave me the confidence to
-                talk to contractors with a clear budget in mind. A must-have
-                tool for any first-time home builder."
+                "Talked to contractors with a clear budget in mind. A
+                must-have."
               </p>
-              <p class="author">
-                A. Kumar<span>First-Time Home Builder, Bengaluru</span>
-              </p>
+              <p class="author">A. Kumar, Bengaluru</p>
             </div>
             <div class="testimonial-card">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
               <p>
-                "The detailed breakdowns are fantastic. I used the Pro version
-                to plan my interior and finishing costs, which helped me stay on
-                track and avoid overspending."
+                "The Pro version saved me lakhs by avoiding overspending on
+                interiors."
               </p>
-              <p class="author">Priya S.<span>Homeowner, Pune</span></p>
+              <p class="author">Priya S., Pune</p>
             </div>
             <div class="testimonial-card">
+              <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
               <p>
-                "I recommend this to all my clients for preliminary budgeting.
-                It's the most accurate and easy-to-use calculator I've found for
-                the Indian market."
+                "The most accurate calculator I've found for the Indian market."
               </p>
-              <p class="author">Rajesh V.<span>Architect, Delhi</span></p>
+              <p class="author">Rajesh V., Architect</p>
             </div>
           </div>
         </div>
@@ -228,32 +248,25 @@
 
       <section id="faq">
         <div class="container">
-          <h2>Frequently Asked Questions</h2>
+          <h2>Common Questions</h2>
           <div class="faq-container">
             <details class="faq-item">
               <summary>How accurate is this calculator?</summary>
               <p>
-                This tool provides a preliminary estimate based on generalized
-                industry averages in India. Actual costs will vary based on your
-                city, material choices, and labor rates. Always consult a
-                professional for a detailed quote.
+                Estimates are based on Indian industry averages. Actual costs
+                vary by city and material choice.
               </p>
             </details>
             <details class="faq-item">
-              <summary>What costs are NOT included in the estimate?</summary>
+              <summary>What costs are NOT included?</summary>
               <p>
-                The estimate covers core construction and finishing. It does not
-                include the cost of land, architectural fees, government
-                permits, utility connections, landscaping, or boundary walls.
+                Land cost, architectural fees, permits, and utility connections
+                are not included.
               </p>
             </details>
             <details class="faq-item">
-              <summary>Is the Pro payment a one-time fee?</summary>
-              <p>
-                Yes! It is a single, one-time payment that gives you full access
-                to all Pro features and future updates for a period of two
-                years. It is not a recurring subscription.
-              </p>
+              <summary>Is the Pro payment recurring?</summary>
+              <p>No! It is a one-time payment for 2 years of full access.</p>
             </details>
           </div>
         </div>
@@ -261,13 +274,13 @@
 
       <section id="cta">
         <div class="container">
-          <h2>Ready to Start Planning Your Dream Home?</h2>
-          <p>
-            Get your free, instant construction estimate and take the first step
-            towards building with confidence.
-          </p>
-          <a href="https://homedesignenglish.com/" target="_blank" class="btn"
-            >Calculate Your Budget Now</a
+          <h2>Start Your Project Today</h2>
+          <p>Get your free estimate and build with confidence.</p>
+          <a
+            href="https://homedesignenglish.com/"
+            target="_blank"
+            class="btn btn-secondary"
+            >Calculate Now</a
           >
         </div>
       </section>
@@ -275,7 +288,7 @@
 
     <footer class="footer">
       <div class="container">
-        <a href="#" class="logo"> <i class="fas fa-home"></i> DreamHomeCalc </a>
+        <a href="#" class="logo"> <i class="fas fa-home"></i> HDE </a>
         <ul class="footer-links">
           <li>
             <a href="https://homedesignenglish.com/#/terms" target="_blank"
@@ -289,7 +302,7 @@
           </li>
           <li><a href="https://homedesignenglish.com/#/contact">Contact</a></li>
         </ul>
-        <p>&copy; 2025 DreamHomeCalc. All rights reserved.</p>
+        <p>&copy; 2025 DreamHomeCalc.</p>
       </div>
     </footer>
 
@@ -308,7 +321,6 @@
 
       hamburger.addEventListener("click", toggleMenu);
 
-      // Close menu when a link is clicked
       navLinks.forEach((link) => {
         link.addEventListener("click", () => {
           if (navMenu.classList.contains("active")) {
